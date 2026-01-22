@@ -1,0 +1,14 @@
+{
+  "name": "sports-partner-finder",
+  "version": "1.0.0",
+  "description": "Find sports partners for golf, tennis, paddle tennis, and soccer",
+  "scripts": {
+    "dev:backend": "cd backend && npm start",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": ["sports", "partner", "finder", "golf", "tennis", "soccer"],
+  "author": "",
+  "license": "MIT"
+}

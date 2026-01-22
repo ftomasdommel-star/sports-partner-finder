@@ -1,0 +1,16 @@
+# Node
+node_modules
+**/node_modules
+
+# MongoDB memory server cache (binarios grandes)
+**/.cache
+**/.cache/**
+
+# Env
+.env
+.env.*
+
+# Builds
+dist
+build
+.next
